@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LSPU Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Registration Form</h2>
+
+    <form id="registrationForm">
+
+        <div class="form-group">
+            <label>First Name *</label>
+            <input type="text" id="firstName" placeholder="e.g Deims" required>
+            <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+            <label>Middle Name</label>
+            <input type="text" id="middleName" placeholder="e.g Batumbakal">
+            <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+            <label>Last Name *</label>
+            <input type="text" id="lastName" placeholder= "e.g Manlulugaw" required>
+            <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+            <label>Course *</label>
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option>BS Computer Science</option>
+                <option>BS Information Technology</option>
+                <option>BS Information Systems</option>
+            </select>
+            <small class="error"></small>
+        </div>
+
+        <!-- PASSWORD -->
+        <div class="form-group password-group">
+            <label>Password *</label>
+            <input type="password" id="password">
+            <span class="toggle-password" data-target="password">👁️</span>
+
+            <!-- Strength Meter -->
+            <div id="strengthMeter">
+                <div id="strengthBar"></div>
+            </div>
+            <small id="strengthText"></small>
+            <small id="strengthHint"></small>
+
+            <small class="error"></small>
+        </div>
+
+        <!-- CONFIRM PASSWORD -->
+        <div class="form-group password-group">
+            <label>Confirm Password *</label>
+            <input type="password" id="confirmPassword">
+            <span class="toggle-password" data-target="confirmPassword">👁️</span>
+            <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+            <label>Gender *</label>
+            <div class="radio-group">
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+            </div>
+            <small class="error"></small>
+        </div>
+
+        <div class="form-group checkbox-group">
+            <input type="checkbox" id="terms">
+            <label for="terms">I accept Terms *</label>
+            <small class="error"></small>
+        </div>
+
+        <button type="submit">Register</button>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
